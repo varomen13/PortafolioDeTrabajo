@@ -1,0 +1,6 @@
+{
+  "name": "Architect Portfolio",
+  "description": "Un portafolio interactivo para un desarrollador Full Stack con estética retro-futurista, sombreadores de lienzo interactivos y contacto inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
